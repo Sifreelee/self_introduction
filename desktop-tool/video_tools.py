@@ -192,3 +192,41 @@ def save_catalog(root, catalog, videos):
         core.atomic(html_file, original_html)
         raise
     return read_catalog(root)
+
+
+def delete_video(root, catalog, index):
+    """移除一个条目和独占的网站视频文件；写入失败时恢复暂存文件。"""
+    root = core.writable(root)
+    if core.digest(root / CONFIG) != catalog['expected']:
+        raise ValueError('视频列表已被其他操作修改，请重新读取后再删除。')
+    entries = list(catalog['config'].get('videos', []))
+    if not isinstance(index, int) or isinstance(index, bool) or not 0 <= index < len(entries):
+        raise ValueError('请先选中网站现有视频。')
+    removed = entries.pop(index)
+    referenced = {(root / item[field]).resolve() for item in entries
+                  for field in ('src', 'poster') if item.get(field)}
+    folder = root / 'assets/videos'
+    candidates = set()
+    for field in ('src', 'poster'):
+        if not removed.get(field):
+            continue
+        target = (root / removed[field]).resolve()
+        if (core.within(target, folder) and core.within(target, root)
+                and target not in referenced and target.is_file()):
+            candidates.add(target)
+    if not candidates:
+        return save_catalog(root, catalog, entries)
+    # 同盘暂存避免跨盘移动；所有操作完成才清理，不生成持久备份。
+    with tempfile.TemporaryDirectory(prefix='.delete-video-', dir=str(folder)) as temporary:
+        moved = []
+        try:
+            for number, target in enumerate(sorted(candidates)):
+                staged = Path(temporary) / str(number)
+                os.rename(str(target), str(staged))
+                moved.append((target, staged))
+            updated = save_catalog(root, catalog, entries)
+        except Exception:
+            for target, staged in reversed(moved):
+                os.rename(str(staged), str(target))
+            raise
+    return updated

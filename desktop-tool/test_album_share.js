@@ -7,7 +7,7 @@ const source = fs.readFileSync(path.join(root, 'js/main.js'), 'utf8');
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 const pageIds = new Set([...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]));
 const albumName = '中国 武汉 & 江城 #1';
-let opened = -1, scrolled = false, selectedPhotos = false;
+let opened = -1, openedPhoto = '', scrolled = false, selectedPhotos = false;
 const context = {
   URL, SITE_DATA: {photos: [{city: albumName}, {city: '北京'}]},
   window: {location: {href: 'https://example.com/site/?from=friend#profile'}},
@@ -15,7 +15,7 @@ const context = {
     ? {scrollIntoView() { scrolled = true; }} : null,
   document: {querySelector: selector => selector === '#works-tabs .tab[data-tab="photos"]'
     ? {classList: {contains: () => false}, click() { selectedPhotos = true; }} : null},
-  openAlbum(gi) { opened = gi; }
+  openAlbum(gi, photoSrc = '') { opened = gi; openedPhoto = photoSrc; }
 };
 vm.createContext(context);
 vm.runInContext(source.slice(source.indexOf('function getAlbumShareUrl('), source.indexOf('function renderPhotos()')), context);
@@ -37,6 +37,17 @@ opened = -1;
 context.window.location.href = 'https://example.com/site/?album=missing';
 context.openSharedAlbum();
 assert.equal(opened, -1);
+
+const photoSrc = 'assets/images/北京/中轴线 #1 & 秋色.jpg';
+context.window.location.href = link;
+const photoLink = context.getAlbumShareUrl(1, photoSrc);
+assert.equal(new URL(photoLink).searchParams.get('photo'), photoSrc);
+context.window.location.href = photoLink;
+context.openSharedAlbum();
+assert.equal(opened, 1);
+assert.equal(openedPhoto, photoSrc, 'photo links reopen the displayed photo by source');
+const albumOnly = context.getAlbumShareUrl(0);
+assert.equal(new URL(albumOnly).searchParams.get('photo'), null, 'opening another album clears a previous photo target');
 
 // Execute the actual Java-injected script with touch events and a native bridge stub.
 const java = fs.readFileSync(path.join(root, 'android-app/app/src/main/java/com/sifreelee/intro/MainActivity.java'), 'utf8');

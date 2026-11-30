@@ -23,7 +23,6 @@ window.JOURNEY_CONFIG = {
     "北京": [
       "中国 北京之夏",
       "中国 北京之秋",
-      "北京 天安门广场及奥体中心",
       "中国 北京故宫"
     ],
     "重庆": [
@@ -51,10 +50,10 @@ window.JOURNEY_CONFIG = {
       "assets/images/bj2/travel-36.jpg",
       "assets/images/bj2/圆明园西洋楼景区的大水法遗址 其二.jpg",
       "assets/images/bj2/圆明园 鸿慈永秙 其六.jpg",
-      "assets/images/bjq/01/历代帝王庙 其八.jpg",
-      "assets/images/bj2/gq/劳动人民文化宫 其五.jpg",
       "assets/images/bj3/bjgg/太和殿 其五.jpg",
-      "assets/images/bj3/bjgg/故宫与景山.jpg"
+      "assets/images/bj3/bjgg/故宫与景山.jpg",
+      "assets/images/bj2/travel-29.jpg",
+      "assets/images/bj2/travel-41.jpg"
     ],
     "重庆": [
       "assets/images/travel-16.jpg",
@@ -75,10 +74,10 @@ window.JOURNEY_CONFIG = {
       "assets/images/bj2/travel-33.jpg",
       "assets/images/bj2/travel-36.jpg",
       "assets/images/bj2/圆明园西洋楼景区的大水法遗址 其二.jpg",
-      "assets/images/bjq/01/历代帝王庙 其八.jpg",
+      "assets/images/bj2/travel-29.jpg",
       "assets/images/bj3/bjgg/太和殿 其五.jpg",
       "assets/images/bj3/bjgg/故宫与景山.jpg",
-      "assets/images/bj2/gq/劳动人民文化宫 其五.jpg"
+      "assets/images/bj2/travel-41.jpg"
     ],
     "重庆": [
       "assets/images/travel-16.jpg",

@@ -34,11 +34,11 @@ window.VIDEO_CONFIG = {
     },
     {
       "title": "南岸小记",
-      "description": "南岸区温暖午后",
+      "description": "南岸温暖午后及夜景",
       "location": "重庆 南岸",
-      "src": "assets/videos/video-9c8fd5aa31b2.mp4",
-      "poster": "assets/videos/video-9c8fd5aa31b2.jpg",
-      "duration": 29.91
+      "src": "assets/videos/video-7b063d48e14b.mp4",
+      "poster": "assets/videos/video-7b063d48e14b.jpg",
+      "duration": 82.15
     }
   ]
 };

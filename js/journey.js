@@ -1,9 +1,9 @@
 (function () {
   const config = window.JOURNEY_CONFIG || {};
   function cover(group) { return group.cover || ((group.photos || [])[0] || {}).src || ''; }
-  function albumLink(gi) {
+  function albumLink(gi, photoSrc = '') {
     closeCityMap();
-    openAlbum(gi);
+    openAlbum(gi, photoSrc);
   }
   function renderRecent() {
     const host = document.getElementById('recent-glance');
@@ -112,10 +112,10 @@
         else picks.push({city: city.name, title: '照片待整理'});
       });
       preview.querySelector('.province-preview-title').innerHTML = `<strong>${esc(province)}</strong><span>${esc(cities.map(city => city.name).join(' · '))}</span>`;
-      preview.querySelector('.province-samples').innerHTML = picks.map(photo => photo.src ? `<a class="province-sample" data-album="${photo.gi}" data-album-url="${esc(getAlbumShareUrl(photo.gi))}" href="${esc(getAlbumShareUrl(photo.gi))}"><span class="province-photo-city">${esc(photo.city)}</span><img src="${esc(photo.src)}" alt="${esc(photo.title)}"><span class="province-photo-title">${esc(photo.title)}</span></a>` : `<div class="province-sample sample-placeholder"><span class="province-photo-city">${esc(photo.city || '待续')}</span><span class="sample-empty-image">${esc(photo.title)}</span></div>`).join('');
+      preview.querySelector('.province-samples').innerHTML = picks.map(photo => photo.src ? `<a class="province-sample" data-album="${photo.gi}" data-photo-src="${esc(photo.src)}" data-album-url="${esc(getAlbumShareUrl(photo.gi, photo.src))}" href="${esc(getAlbumShareUrl(photo.gi, photo.src))}"><span class="province-photo-city">${esc(photo.city)}</span><img src="${esc(photo.src)}" alt="${esc(photo.title)}"><span class="province-photo-title">${esc(photo.title)}</span></a>` : `<div class="province-sample sample-placeholder"><span class="province-photo-city">${esc(photo.city || '待续')}</span><span class="sample-empty-image">${esc(photo.title)}</span></div>`).join('');
       preview.querySelectorAll('[data-album]').forEach(link => link.addEventListener('click', e => {
         if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
-        e.preventDefault(); albumLink(+link.dataset.album);
+        e.preventDefault(); albumLink(+link.dataset.album, link.dataset.photoSrc);
       }));
       focusProvince(pid, null);
     }

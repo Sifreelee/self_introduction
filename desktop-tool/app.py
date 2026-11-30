@@ -25,7 +25,7 @@ STATE = BASE / '_data'
 class PhotoCheckList(ttk.Treeview):
     """只有独立的方框列可勾选；名称列仅切换焦点和预览。"""
     def __init__(self, parent, width=25, **kwargs):
-        super().__init__(parent, columns=('check', 'name'), show='headings', selectmode='browse')
+        super().__init__(parent, columns=('check', 'name'), show='headings', selectmode='browse', **kwargs)
         self.heading('check', text='选')
         self.heading('name', text='名称')
         self.column('check', width=34, minwidth=34, stretch=False, anchor='center')
@@ -247,7 +247,7 @@ class App(tk.Tk):
         self.map_city_combo.pack(side='left', fill='x', expand=True)
         self.map_city_combo.bind('<<ComboboxSelected>>', lambda e: self.load_map_city())
         self.map_hint = tk.StringVar()
-        ttk.Label(page, textvariable=self.map_hint, style='Hint.TLabel').pack(anchor='w', pady=8)
+        ttk.Label(row, textvariable=self.map_hint, style='Hint.TLabel').pack(side='left', padx=(12, 0))
         ttk.Label(page, text='对应相册（可多选；清空选择可暂停该城市的照片）').pack(anchor='w')
         area = ttk.Frame(page)
         area.pack(fill='both', expand=True, pady=8)
@@ -261,46 +261,73 @@ class App(tk.Tk):
         self.map_selected_count = tk.StringVar(value='已选 0 张 / 9 张')
         count_header = ttk.Frame(area)
         count_header.grid(row=0, column=1, sticky='ew', padx=(0, 8), pady=(0, 7))
-        ttk.Label(count_header, text='照片列表').pack(side='left')
+        self.map_photo_list_title = tk.StringVar(value='照片列表')
+        ttk.Label(count_header, textvariable=self.map_photo_list_title).pack(side='left')
         self.map_count_label = ttk.Label(count_header, textvariable=self.map_selected_count, foreground=self.palette['cinnabar'], font=('Microsoft YaHei UI', 12, 'bold'))
         self.map_count_label.pack(side='right')
         album_area = ttk.Frame(area)
         album_area.grid(row=1, column=0, sticky='nsew', padx=(0, 8))
-        self.map_albums = PhotoCheckList(album_area, width=20)
+        self.map_albums = PhotoCheckList(album_area, width=20, height=4)
         scroll = ttk.Scrollbar(album_area, command=self.map_albums.yview)
         scroll.pack(side='right', fill='y')
         self.map_albums.pack(fill='both', expand=True)
         self.map_albums.configure(yscrollcommand=scroll.set)
         self.map_albums.bind('<<ListboxSelect>>', lambda e: self.load_map_photos())
+        self.map_albums.bind('<<RowPreview>>', lambda e: self.load_map_photos())
         photo_area = ttk.Frame(area)
         photo_area.grid(row=1, column=1, sticky='nsew', padx=(0, 8))
         self.map_confirm_text = tk.StringVar(value='确认选取（已选 0 张）')
         self.map_confirm_selection = ttk.Button(photo_area, textvariable=self.map_confirm_text, style='Accent.TButton', command=self.save_map_city)
         self.map_confirm_selection.pack(side='bottom', fill='x', pady=(8, 0))
-        self.map_photos = PhotoCheckList(photo_area, width=30)
+        self.map_photos = PhotoCheckList(photo_area, width=30, height=4)
         photo_scroll = ttk.Scrollbar(photo_area, command=self.map_photos.yview)
         photo_scroll.pack(side='right', fill='y')
         self.map_photos.pack(fill='both', expand=True)
         self.map_photos.configure(yscrollcommand=photo_scroll.set)
         self.map_photos.bind('<<ListboxSelect>>', lambda e: self.map_photo_checked())
         self.map_photos.bind('<<RowPreview>>', lambda e: self.preview_map_photo())
-        self.map_photo_preview = ttk.Label(area, text='选择照片后预览', anchor='center', width=22)
-        self.map_photo_preview.grid(row=1, column=2, sticky='nsew')
+        preview_area = ttk.Frame(area)
+        preview_area.grid(row=1, column=2, sticky='nsew')
+        self.map_photo_preview = ttk.Label(preview_area, text='选择照片后预览', anchor='center', width=22)
         self.map_photo_options = []
+        self.map_all_photo_options = []
         self.map_selected_photos = []
         self.map_slots = [''] * 9
         self.map_saved_selection = None
+        selected_area = ttk.Frame(preview_area)
+        selected_area.pack(side='bottom', fill='x', pady=(6, 0))
+        self.map_photo_preview.pack(fill='both', expand=True)
+        ttk.Label(selected_area, text='已选照片名称（点击预览）').pack(anchor='w')
+        self.map_selected_names = tk.Listbox(selected_area, height=3, exportselection=False,
+                                             bg=self.palette['card'], fg=self.palette['ink'],
+                                             selectbackground=self.palette['teal'], selectforeground='#FFFFFF',
+                                             font=('Microsoft YaHei UI', 9), relief='flat')
+        selected_scroll = ttk.Scrollbar(selected_area, command=self.map_selected_names.yview)
+        selected_scroll.pack(side='right', fill='y')
+        self.map_selected_names.pack(fill='x', expand=True)
+        self.map_selected_names.configure(yscrollcommand=selected_scroll.set)
+        self.map_selected_names.bind('<<ListboxSelect>>', lambda e: self.preview_selected_map_photo())
         self.map_selection_status = tk.StringVar(value='已选 0 / 9 张')
-        ttk.Label(page, textvariable=self.map_selection_status, style='Hint.TLabel').pack(anchor='w', pady=3)
-        self.map_slots_button = ttk.Button(page, text='设置直辖市的 9 个展示位置…', command=self.edit_map_slots, state='disabled')
-        self.map_slots_button.pack(anchor='w', pady=3)
-        ttk.Checkbutton(page, text='只使用照片标题中包含该城市名的照片', variable=self.map_match, command=self.load_map_photos).pack(anchor='w')
+        selection_status_label = ttk.Label(page, textvariable=self.map_selection_status, style='Hint.TLabel')
+        selection_status_label.pack(anchor='w', pady=3)
+        options_row = ttk.Frame(page)
+        self.map_slots_button = ttk.Button(options_row, text='设置直辖市的 9 个展示位置…', command=self.edit_map_slots, state='disabled')
+        self.map_slots_button.pack(side='left')
+        match_button = ttk.Checkbutton(options_row, text='只使用照片标题中包含该城市名的照片', variable=self.map_match, command=self.load_map_photos)
+        match_button.pack(side='left', padx=(12, 0))
         row = ttk.Frame(page)
         row.pack(fill='x', pady=12)
         ttk.Button(row, text='重新读取', command=self.load_map_city).pack(side='left')
         ttk.Button(row, text='预览本地网站', command=self.preview).pack(side='left', padx=8)
         ttk.Button(row, text='删除所选地点', command=self.delete_map_city).pack(side='left', padx=8)
         ttk.Button(row, text='保存选取结果', style='Accent.TButton', command=self.save_map_city).pack(side='right')
+        # 先为名称列表和保存按钮留出空间，窗口变小时仅收缩相册浏览区。
+        for widget in (area, selection_status_label, row):
+            widget.pack_forget()
+        row.pack(side='bottom', fill='x', pady=12)
+        options_row.pack(side='bottom', fill='x', pady=3)
+        selection_status_label.pack(side='bottom', anchor='w', pady=3)
+        area.pack(fill='both', expand=True, pady=8)
 
     def delete_map_city(self):
         try:
@@ -323,6 +350,10 @@ class App(tk.Tk):
                 self.map_albums.delete(0, 'end')
                 self.map_photos.delete(0, 'end')
                 self.map_photo_options = []
+                self.map_all_photo_options = []
+                self.map_selected_photos = []
+                self.map_slots = [''] * 9
+                self.map_photo_list_title.set('照片列表')
                 self.map_photo_preview.configure(image='', text='请先选择城市')
                 self.map_hint.set('删除地点仅移除地图足迹，相册和照片保留。')
                 self.map_saved_selection = None
@@ -336,11 +367,17 @@ class App(tk.Tk):
                 self.map_albums.insert('end', album['name'])
                 if album['name'] in data['albums']:
                     self.map_albums.selection_set(i)
+            initial = next(iter(self.map_albums.curselection()), 0)
+            if self.albums:
+                self.map_albums.focus(str(initial))
+                ttk.Treeview.selection_set(self.map_albums, str(initial))
+                self.map_albums.see(str(initial))
             self.map_match.set(data['match'] == 'title')
             self.map_selected_photos = list(dict.fromkeys(data['photos'] + [src for src in data.get('slots', []) if src]))
             self.map_slots = (data.get('slots', []) + [''] * 9)[:9]
             self.map_slots_button.configure(state='normal' if self.map_city.get() in ('北京', '天津', '上海', '重庆') else 'disabled')
             self.map_photo_options = []
+            self.map_photos.delete(0, 'end')
             self.load_map_photos()
             self.map_saved_selection = self.map_selection_signature()
             self.update_map_selection_status()
@@ -350,14 +387,19 @@ class App(tk.Tk):
             self.error(e)
 
     def map_photo_checked(self):
-        chosen = self.map_photos.curselection()
-        if len(chosen) > 9:
+        self.remember_map_photo_selection()
+        if len(self.map_selected_photos) > 9:
             last = int(self.map_photos.focus())
             self.map_photos.checked.discard(last)
             self.map_photos.item(str(last), text='☐ ' + self.map_photos.values[last])
             self.map_hint.set('每个城市最多勾选 9 张照片。')
+            self.remember_map_photo_selection()
+        focused_album = self.map_albums.focus()
+        if self.map_photos.curselection() and focused_album and int(focused_album) not in self.map_albums.checked:
+            self.map_albums.selection_set(int(focused_album))
+            self.load_map_photos()
         if self.map_city.get() in ('北京', '天津', '上海', '重庆'):
-            photos = [self.map_photo_options[i]['src'] for i in self.map_photos.curselection()]
+            photos = self.map_selected_photos
             self.map_slots = [src if src in photos else '' for src in self.map_slots]
             for src in photos:
                 if src not in self.map_slots and '' in self.map_slots:
@@ -367,11 +409,12 @@ class App(tk.Tk):
 
     def map_selection_signature(self):
         return (self.map_city.get(), tuple(self.map_albums.get(i) for i in self.map_albums.curselection()),
-                tuple(self.map_photo_options[i]['src'] for i in self.map_photos.curselection()),
+                tuple(sorted(self.map_selected_photos)),
                 tuple(self.map_slots), self.map_match.get())
 
     def update_map_selection_status(self):
-        count = len(self.map_photos.curselection())
+        self.remember_map_photo_selection()
+        count = len(self.map_selected_photos)
         self.map_selected_count.set('已选 %d 张 / 9 张' % count)
         self.map_confirm_text.set('确认选取（已选 %d 张）' % count)
         state = '已保存' if self.map_expected is not None and self.map_selection_signature() == self.map_saved_selection else '未保存'
@@ -379,8 +422,24 @@ class App(tk.Tk):
         if self.map_city.get() in ('北京', '天津', '上海', '重庆'):
             text += ' · 已指定 %d / 9 个位置' % sum(bool(src) for src in self.map_slots)
         self.map_selection_status.set(text)
+        titles = {item['src']: item['title'] + ' · ' + item['album']
+                  for item in self.map_all_photo_options}
+        names = [titles.get(src, Path(src).name) for src in self.map_selected_photos]
+        self.map_selected_names.delete(0, 'end')
+        for name in names:
+            self.map_selected_names.insert('end', name)
+        if not names:
+            self.map_selected_names.insert('end', '未指定照片：从已勾选相册随机展示')
+
+    def remember_map_photo_selection(self):
+        visible = {item['src'] for item in self.map_photo_options}
+        chosen = {self.map_photo_options[i]['src'] for i in self.map_photos.curselection()}
+        self.map_selected_photos = [src for src in self.map_selected_photos if src not in visible or src in chosen]
+        self.map_selected_photos.extend(item['src'] for item in self.map_photo_options
+                                        if item['src'] in chosen and item['src'] not in self.map_selected_photos)
 
     def edit_map_slots(self):
+        options = list(self.map_all_photo_options)
         window = tk.Toplevel(self)
         window.title(self.map_city.get() + ' · 9 个展示位置')
         window.geometry('850x620')
@@ -389,7 +448,7 @@ class App(tk.Tk):
         ttk.Label(window, text='每个位置可指定一张照片；留空由相册随机补充。固定照片不能重复。', padding=12).pack(fill='x')
         grid = ttk.Frame(window, padding=12)
         grid.pack(fill='both', expand=True)
-        labels = ['自动随机补充'] + [item['title'] + ' · ' + str(i + 1) for i, item in enumerate(self.map_photo_options)]
+        labels = ['自动随机补充'] + [item['title'] + ' · ' + item['album'] for item in options]
         fields = []
         images = []
         def refresh(index):
@@ -400,7 +459,7 @@ class App(tk.Tk):
                 return
             try:
                 root = self.root_path()
-                path = root / self.map_photo_options[value - 1]['src']
+                path = root / options[value - 1]['src']
                 if not core.within(path, root / 'assets'):
                     return
                 with Image.open(str(path)) as image:
@@ -420,24 +479,21 @@ class App(tk.Tk):
             preview.pack(fill='both', expand=True)
             combo = ttk.Combobox(frame, state='readonly', values=labels, width=24)
             combo.pack(fill='x', pady=5)
-            selected = next((j + 1 for j, item in enumerate(self.map_photo_options) if item['src'] == self.map_slots[i]), 0)
+            selected = next((j + 1 for j, item in enumerate(options) if item['src'] == self.map_slots[i]), 0)
             combo.current(selected)
             fields.append((combo, preview))
             combo.bind('<<ComboboxSelected>>', lambda e, index=i: refresh(index))
             refresh(i)
             grid.rowconfigure(i // 3, weight=1)
         def apply():
-            slots = [self.map_photo_options[combo.current() - 1]['src'] if combo.current() > 0 else '' for combo, _ in fields]
+            slots = [options[combo.current() - 1]['src'] if combo.current() > 0 else '' for combo, _ in fields]
             chosen = [value for value in slots if value]
             if len(chosen) != len(set(chosen)):
                 messagebox.showerror('照片重复', '请为各位置选择不同照片。', parent=window)
                 return
             self.map_slots = slots
-            self.map_photos.checked.clear()
-            for i, item in enumerate(self.map_photo_options):
-                self.map_photos.item(str(i), text='☐ ' + self.map_photos.values[i])
-                if item['src'] in chosen:
-                    self.map_photos.selection_set(i)
+            self.map_selected_photos = chosen
+            self.render_map_photos()
             self.map_hint.set('9 个位置已设置，点击“保存选取结果”后生效。')
             self.update_map_selection_status()
             window.destroy()
@@ -445,20 +501,30 @@ class App(tk.Tk):
 
     def load_map_photos(self):
         try:
+            self.remember_map_photo_selection()
             albums = [self.map_albums.get(i) for i in self.map_albums.curselection()]
-            selected = [self.map_photo_options[i]['src'] for i in self.map_photos.curselection()] if self.map_photo_options else self.map_selected_photos
-            self.map_photo_options = featured.map_photo_options(self.root_path(), albums, self.map_city.get(), 'title' if self.map_match.get() else 'auto')
-            available = {item['src'] for item in self.map_photo_options}
+            root = self.root_path()
+            match = 'title' if self.map_match.get() else 'auto'
+            self.map_all_photo_options = featured.map_photo_options(root, albums, self.map_city.get(), match)
+            available = {item['src'] for item in self.map_all_photo_options}
+            self.map_selected_photos = [src for src in self.map_selected_photos if src in available]
             self.map_slots = [src if src in available else '' for src in self.map_slots]
-            self.map_photos.delete(0, 'end')
-            for i, item in enumerate(self.map_photo_options):
-                self.map_photos.insert('end', item['title'] + ' · ' + item['album'])
-                if item['src'] in selected:
-                    self.map_photos.selection_set(i)
-            self.preview_map_photo()
-            self.update_map_selection_status()
+            focused = self.map_albums.focus()
+            album = self.map_albums.get(focused) if focused else ''
+            self.map_photo_options = featured.map_photo_options(root, [album], self.map_city.get(), match) if album else []
+            self.map_photo_list_title.set('照片列表 · ' + album if album else '照片列表')
+            self.render_map_photos()
         except Exception as e:
             self.error(e)
+
+    def render_map_photos(self):
+        self.map_photos.delete(0, 'end')
+        for i, item in enumerate(self.map_photo_options):
+            self.map_photos.insert('end', item['title'])
+            if item['src'] in self.map_selected_photos:
+                self.map_photos.selection_set(i)
+        self.preview_map_photo()
+        self.update_map_selection_status()
 
     def preview_map_photo(self):
         try:
@@ -469,8 +535,19 @@ class App(tk.Tk):
                 return
             index = int(focused) if focused and int(focused) < len(self.map_photo_options) else chosen[-1]
             item = self.map_photo_options[index]
+            self.show_map_photo(item['src'])
+        except Exception:
+            self.map_photo_preview.configure(image='', text='暂不能预览这张照片')
+
+    def preview_selected_map_photo(self):
+        chosen = self.map_selected_names.curselection()
+        if chosen and chosen[0] < len(self.map_selected_photos):
+            self.show_map_photo(self.map_selected_photos[chosen[0]])
+
+    def show_map_photo(self, src):
+        try:
             root = self.root_path()
-            path = root / item['src']
+            path = root / src
             if not core.within(path, root / 'assets') or not path.is_file():
                 self.map_photo_preview.configure(image='', text='此照片暂不能本地预览')
                 return
@@ -490,7 +567,8 @@ class App(tk.Tk):
             city = self.map_city.get()
             albums = [self.map_albums.get(i) for i in self.map_albums.curselection()]
             match = 'title' if self.map_match.get() else 'auto'
-            photos = [self.map_photo_options[i]['src'] for i in self.map_photos.curselection()]
+            self.remember_map_photo_selection()
+            photos = list(self.map_selected_photos)
             def done(name):
                 self.load_map_city()
                 self.load_featured()

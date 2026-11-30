@@ -420,17 +420,20 @@ function initAlbumSearch() {
 }
 
 // 相册名作为链接标识，调整相册排序后分享链接仍指向原相册。
-function getAlbumShareUrl(gi) {
+function getAlbumShareUrl(gi, photoSrc = "") {
   const group = SITE_DATA.photos[gi];
   if (!group) return "";
   const url = new URL(window.location.href);
   url.searchParams.set("album", group.city);
+  if (photoSrc) url.searchParams.set("photo", photoSrc);
+  else url.searchParams.delete("photo");
   url.hash = "works";
   return url.href;
 }
 
 function openSharedAlbum() {
-  const name = new URL(window.location.href).searchParams.get("album");
+  const params = new URL(window.location.href).searchParams;
+  const name = params.get("album");
   if (name === null) return;
   const gi = SITE_DATA.photos.findIndex(group => group.city === name);
   if (gi < 0) return;
@@ -438,7 +441,7 @@ function openSharedAlbum() {
   if (tab && !tab.classList.contains("active")) tab.click();
   const section = $("#works");
   if (section) section.scrollIntoView();
-  openAlbum(gi);
+  openAlbum(gi, params.get("photo") || "");
 }
 
 function renderPhotos() {
@@ -878,7 +881,7 @@ function renderBrowserGrid() {
   setTimeout(updateBrowserRail, 400);
 }
 
-function openAlbum(gi) {
+function openAlbum(gi, photoSrc = "") {
   const group = SITE_DATA.photos[gi];
   if (!group) return;
   browserGroup = group;
@@ -904,6 +907,12 @@ function openAlbum(gi) {
   albumBrowser.classList.add("open");
   albumBrowser.setAttribute("aria-hidden", "false");
   document.body.style.overflow = "hidden";
+  const photoIndex = photoSrc ? (group.photos || []).findIndex(photo => photo.src === photoSrc) : -1;
+  if (photoIndex >= 0) {
+    albumPhotos = group.photos;
+    albumCity = group.city;
+    openLightbox(photoIndex);
+  }
 }
 
 function closeAlbumBrowser() {

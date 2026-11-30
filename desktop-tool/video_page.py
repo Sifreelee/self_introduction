@@ -1,7 +1,7 @@
 """桌面管家的独立视频页面。"""
 from pathlib import Path
 import tkinter as tk
-from tkinter import ttk, filedialog
+from tkinter import ttk, filedialog, messagebox
 import uuid
 
 import core
@@ -41,7 +41,9 @@ class VideoPage(ttk.Frame):
         ttk.Label(row, text='网站现有视频 · 选中后编辑名字、简介和拍摄地').pack(side='left')
         ttk.Button(row, text='重新读取', command=self.reload).pack(side='right')
         ttk.Button(row, text='保存资料', command=self.save).pack(side='right', padx=8)
-        self.list = ttk.Treeview(self, columns=('title', 'location'), show='headings', height=4)
+        self.delete_button = ttk.Button(row, text='删除这一项', command=self.delete, state='disabled')
+        self.delete_button.pack(side='right')
+        self.list = ttk.Treeview(self, columns=('title', 'location'), show='headings', height=4, selectmode='browse')
         self.list.heading('title', text='视频名字')
         self.list.heading('location', text='拍摄地')
         self.list.pack(fill='both', expand=True, pady=7)
@@ -53,6 +55,7 @@ class VideoPage(ttk.Frame):
         file = filedialog.askopenfilename(parent=self.app, title='选择视频，原文件会保留', filetypes=[('视频', '*.mp4 *.mov *.mkv *.webm *.avi *.m4v'), ('所有文件', '*.*')])
         if file:
             self.selected = None
+            self.delete_button.configure(state='disabled')
             self.list.selection_remove(self.list.selection())
             self.source.set(file)
             self.title.set(Path(file).stem)
@@ -64,6 +67,7 @@ class VideoPage(ttk.Frame):
             self.app.guard_idle()
             self.catalog = video_tools.read_catalog(self.app.root_path())
             self.selected = None
+            self.delete_button.configure(state='disabled')
             self.list.delete(*self.list.get_children())
             for i, item in enumerate(self.catalog['config'].get('videos', [])):
                 self.list.insert('', 'end', iid=str(i), values=(item.get('title', ''), item.get('location', '')))
@@ -71,9 +75,14 @@ class VideoPage(ttk.Frame):
             self.app.error(error)
 
     def select(self, event=None):
-        if self.app.busy or not self.list.selection() or not self.catalog:
+        if self.app.busy:
+            return
+        if not self.list.selection() or not self.catalog:
+            self.selected = None
+            self.delete_button.configure(state='disabled')
             return
         self.selected = int(self.list.selection()[0])
+        self.delete_button.configure(state='normal')
         item = self.catalog['config']['videos'][self.selected]
         self.title.set(item.get('title', ''))
         self.description.set(item.get('description', ''))
@@ -95,6 +104,24 @@ class VideoPage(ttk.Frame):
             video_tools.save_catalog(self.app.root_path(), self.catalog, entries)
             self.reload()
             self.result.set('视频资料已保存；上传 GitHub 后线上生效。')
+        except Exception as error:
+            self.app.error(error)
+
+    def delete(self):
+        try:
+            self.app.guard_idle()
+            if self.selected is None or self.catalog is None:
+                raise ValueError('请先选中网站现有视频。')
+            root = self.app.root_path()
+            item = self.catalog['config']['videos'][self.selected]
+            if not messagebox.askyesno('删除这一项', '确定删除“%s”？\n\n将移除这一项，并删除网站 assets/videos 内不再被其他视频使用的压缩视频和封面。\n导入时的源文件保留。上传 GitHub 后线上生效。\n此操作无法撤销。' % item.get('title', ''), parent=self.app, icon='warning', default='no'):
+                return
+            video_tools.delete_video(root, self.catalog, self.selected)
+            self.reload()
+            for field in (self.source, self.title, self.description, self.location):
+                field.set('')
+            self.result.set('已删除“%s”及未共用的网站压缩视频和封面，源文件保留；上传 GitHub 后线上生效。' % item.get('title', ''))
+            self.app.log(self.result.get())
         except Exception as error:
             self.app.error(error)
 
