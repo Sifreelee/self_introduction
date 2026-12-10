@@ -27,6 +27,9 @@ window.JOURNEY_CONFIG = {
     ],
     "重庆": [
       "中国 重庆"
+    ],
+    "沈阳": [
+      "辽宁 沈阳"
     ]
   },
   "cityPhotoMatch": {
@@ -34,7 +37,8 @@ window.JOURNEY_CONFIG = {
     "青岛": "title",
     "天津": "auto",
     "北京": "auto",
-    "重庆": "auto"
+    "重庆": "auto",
+    "沈阳": "auto"
   },
   "cityPhotos": {
     "渭南": [
@@ -65,6 +69,9 @@ window.JOURNEY_CONFIG = {
       "assets/images/travel-21.jpg",
       "assets/images/cq2/cq209.jpg",
       "assets/images/cq2/cq215.jpg"
+    ],
+    "沈阳": [
+      "assets/images/sy2/sy210.jpg"
     ]
   },
   "cityPhotoSlots": {

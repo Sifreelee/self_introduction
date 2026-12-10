@@ -470,30 +470,30 @@ const SITE_DATA = {
 { src: "assets/images/bj2/圆明园 长春园 其一.jpg", title: "圆明园 长春园 其一" },
 { src: "assets/images/bj2/圆明园 长春园 其二.jpg", title: "圆明园 长春园 其二" },
 { src: "assets/images/bj2/圆明园 长春园 其三.jpg", title: "圆明园 长春园 其三" },
-{ src: "assets/images/bj2/圆明园之荷 其一.jpg", title: "圆明园之荷 其一" },
-{ src: "assets/images/bj2/圆明园之荷 其二.jpg", title: "圆明园之荷 其二" },
-{ src: "assets/images/bj2/圆明园之莲 其一.jpg", title: "圆明园之莲 其一" },
-{ src: "assets/images/bj2/圆明园之莲 其二.jpg", title: "圆明园之莲 其二" },
+
+
+
+
 { src: "assets/images/bj2/圆明园博物馆.jpg", title: "圆明园博物馆" },
-{ src: "assets/images/bj2/圆明园白骨顶鸡.jpg", title: "圆明园白骨顶鸡" },
-{ src: "assets/images/bj2/圆明园花丛 其一.jpg", title: "圆明园花丛 其一" },
-{ src: "assets/images/bj2/圆明园花丛 其二.jpg", title: "圆明园花丛 其二" },
-{ src: "assets/images/bj2/圆明园花丛 其三.jpg", title: "圆明园花丛 其三" },
-{ src: "assets/images/bj2/圆明园鸭子.jpg", title: "圆明园鸭子" },
-{ src: "assets/images/bj2/圆明园鸭子与锦鲤.jpg", title: "圆明园鸭子与锦鲤" },
-{ src: "assets/images/bj2/圆明园鸳鸯 其一.jpg", title: "圆明园鸳鸯 其一" },
-{ src: "assets/images/bj2/圆明园鸳鸯 其二.jpg", title: "圆明园鸳鸯 其二" },
-{ src: "assets/images/bj2/圆明园鸳鸯 其三.jpg", title: "圆明园鸳鸯 其三" },
-{ src: "assets/images/bj2/圆明园鸳鸯 其四.jpg", title: "圆明园鸳鸯 其四" },
-{ src: "assets/images/bj2/圆明园黑天鹅.jpg", title: "圆明园黑天鹅" },
+
+
+
+
+
+
+
+
+
+
+
 { src: "assets/images/bj2/圆明园 藻园小玳瑁.jpg", title: "圆明园 藻园小玳瑁" },
-{ src: "assets/images/bj2/圆明园 藻园鸽子.jpg", title: "圆明园 藻园鸽子" },
+
 { src: "assets/images/bj2/圆明园 鸿慈永秙 锦鲤.jpg", title: "圆明园 鸿慈永秙 锦鲤" },
 { src: "assets/images/bj2/圆明园 鸿慈永秙 其一.jpg", title: "圆明园 鸿慈永秙 其一" },
 { src: "assets/images/bj2/圆明园 鸿慈永秙 其二.jpg", title: "圆明园 鸿慈永秙 其二" },
 { src: "assets/images/bj2/圆明园 鸿慈永秙 其三.jpg", title: "圆明园 鸿慈永秙 其三" },
-{ src: "assets/images/bj2/圆明园 鸿慈永秙 其四.jpg", title: "圆明园 鸿慈永秙 其四" },
-{ src: "assets/images/bj2/圆明园 鸿慈永秙 其五.jpg", title: "圆明园 鸿慈永秙 其五" },
+
+
 { src: "assets/images/bj2/圆明园 鸿慈永秙 其六.jpg", title: "圆明园 鸿慈永秙 其六" },
 { src: "assets/images/bj2/圆明园 鸿慈永秙 其七.jpg", title: "圆明园 鸿慈永秙 其七" },
 { src: "assets/images/bj2/圆明园 鸿慈永秙 其八.jpg", title: "圆明园 鸿慈永秙 其八" }
@@ -520,7 +520,7 @@ const SITE_DATA = {
 { src: "assets/images/bjq/奥森之秋 其十.jpg", title: "奥森之秋 其十" },
 { src: "assets/images/bjq/奥森之秋 十一.jpg", title: "奥森之秋 十一" },
 { src: "assets/images/bjq/奥森之秋 十二.jpg", title: "奥森之秋 十二" },
-{ src: "assets/images/bjq/奥森之秋 十三.jpg", title: "奥森之秋 十三" },
+
 { src: "assets/images/bjq/奥森之秋 十四.jpg", title: "奥森之秋 十四" },
 { src: "assets/images/bjq/奥森之秋 十五.jpg", title: "奥森之秋 十五" },
 { src: "assets/images/bjq/奥森之花.jpg", title: "奥森之花" },
@@ -577,16 +577,16 @@ const SITE_DATA = {
 { src: "assets/images/bjq/国庆花篮.jpg", title: "国庆花篮" },
 { src: "assets/images/bjq/太庙 其一.jpg", title: "太庙 其一" },
 { src: "assets/images/bjq/太庙 其二.jpg", title: "太庙 其二" },
-{ src: "assets/images/bjq/太庙桂花 其一.jpg", title: "太庙桂花 其一" },
-{ src: "assets/images/bjq/太庙桂花 其二.jpg", title: "太庙桂花 其二" },
-{ src: "assets/images/bjq/太庙桂花 其三.jpg", title: "太庙桂花 其三" },
-{ src: "assets/images/bjq/太庙桂花 其四.jpg", title: "太庙桂花 其四" },
-{ src: "assets/images/bjq/太庙石蒜.jpg", title: "太庙石蒜" },
-{ src: "assets/images/bjq/太庙菊花 其一.jpg", title: "太庙菊花 其一" },
-{ src: "assets/images/bjq/太庙菊花 其二.jpg", title: "太庙菊花 其二" },
-{ src: "assets/images/bjq/太庙菊花 其三.jpg", title: "太庙菊花 其三" },
-{ src: "assets/images/bjq/太庙菊花 其四.jpg", title: "太庙菊花 其四" },
-{ src: "assets/images/bjq/太庙菊花 其五.jpg", title: "太庙菊花 其五" },
+
+
+
+
+
+
+
+
+
+
 { src: "assets/images/bjq/奥体地标.jpg", title: "奥体地标" },
 { src: "assets/images/bjq/文庙后街.jpg", title: "文庙后街" },
 { src: "assets/images/bjq/王府井.jpg", title: "王府井" },
@@ -761,7 +761,7 @@ const SITE_DATA = {
       {"src": "assets/images/bjq/02/国图附近俯瞰北京 其五.jpg", "title": "国图附近俯瞰北京 其五"},
       {"src": "assets/images/bjq/02/国图附近俯瞰北京 其六.jpg", "title": "国图附近俯瞰北京 其六"},
       {"src": "assets/images/bjq/02/紫竹院之夜.jpg", "title": "紫竹院之夜"},
-      {"src": "assets/images/bjq/02/紫竹院之花.jpg", "title": "紫竹院之花"},
+      
       {"src": "assets/images/bjq/02/运动员中心附近 其一.jpg", "title": "运动员中心附近 其一"},
       {"src": "assets/images/bjq/02/运动员中心附近 其二.jpg", "title": "运动员中心附近 其二"},
     
@@ -835,26 +835,26 @@ const SITE_DATA = {
         { src: "assets/images/dt/东南邑.jpg", title: "东南邑" },
         { src: "assets/images/dt/九龙壁.jpg", title: "九龙壁" },
         { src: "assets/images/dt/云冈全景 其一.jpg", title: "云冈全景 其一" },
-        { src: "assets/images/dt/云冈全景 其三.jpg", title: "云冈全景 其三" },
         { src: "assets/images/dt/云冈全景 其二.jpg", title: "云冈全景 其二" },
-        { src: "assets/images/dt/云冈全景 其五.jpg", title: "云冈全景 其五" },
+        { src: "assets/images/dt/云冈全景 其三.jpg", title: "云冈全景 其三" },
         { src: "assets/images/dt/云冈全景 其四.jpg", title: "云冈全景 其四" },
+        { src: "assets/images/dt/云冈全景 其五.jpg", title: "云冈全景 其五" },
         { src: "assets/images/dt/云冈石窟昙曜五窟 其一.jpg", title: "云冈石窟昙曜五窟 其一" },
-        { src: "assets/images/dt/云冈石窟昙曜五窟 其三.jpg", title: "云冈石窟昙曜五窟 其三" },
         { src: "assets/images/dt/云冈石窟昙曜五窟 其二.jpg", title: "云冈石窟昙曜五窟 其二" },
+        { src: "assets/images/dt/云冈石窟昙曜五窟 其三.jpg", title: "云冈石窟昙曜五窟 其三" },
+        { src: "assets/images/dt/云冈石窟昙曜五窟 其四.jpg", title: "云冈石窟昙曜五窟 其四" },
         { src: "assets/images/dt/云冈石窟昙曜五窟 其五.jpg", title: "云冈石窟昙曜五窟 其五" },
         { src: "assets/images/dt/云冈石窟昙曜五窟 其六.jpg", title: "云冈石窟昙曜五窟 其六" },
-        { src: "assets/images/dt/云冈石窟昙曜五窟 其四.jpg", title: "云冈石窟昙曜五窟 其四" },
         { src: "assets/images/dt/云冈石窟第10窟 其一.jpg", title: "云冈石窟第10窟 其一" },
-        { src: "assets/images/dt/云冈石窟第10窟 其三.jpg", title: "云冈石窟第10窟 其三" },
         { src: "assets/images/dt/云冈石窟第10窟 其二.jpg", title: "云冈石窟第10窟 其二" },
+        { src: "assets/images/dt/云冈石窟第10窟 其三.jpg", title: "云冈石窟第10窟 其三" },
         { src: "assets/images/dt/云冈石窟第11窟 其一.jpg", title: "云冈石窟第11窟 其一" },
         { src: "assets/images/dt/云冈石窟第11窟 其二.jpg", title: "云冈石窟第11窟 其二" },
         { src: "assets/images/dt/云冈石窟第12窟 其一.jpg", title: "云冈石窟第12窟 其一" },
         { src: "assets/images/dt/云冈石窟第12窟 其二.jpg", title: "云冈石窟第12窟 其二" },
         { src: "assets/images/dt/云冈石窟第6窟 其一.jpg", title: "云冈石窟第6窟 其一" },
-        { src: "assets/images/dt/云冈石窟第6窟 其三.jpg", title: "云冈石窟第6窟 其三" },
         { src: "assets/images/dt/云冈石窟第6窟 其二.jpg", title: "云冈石窟第6窟 其二" },
+        { src: "assets/images/dt/云冈石窟第6窟 其三.jpg", title: "云冈石窟第6窟 其三" },
         { src: "assets/images/dt/云冈石窟第6窟 其四.jpg", title: "云冈石窟第6窟 其四" },
         { src: "assets/images/dt/云冈石窟第7窟 其一.jpg", title: "云冈石窟第7窟 其一" },
         { src: "assets/images/dt/云冈石窟第7窟 其二.jpg", title: "云冈石窟第7窟 其二" },
@@ -864,8 +864,8 @@ const SITE_DATA = {
         { src: "assets/images/dt/华严广场.jpg", title: "华严广场" },
         { src: "assets/images/dt/古城之霞.jpg", title: "古城之霞" },
         { src: "assets/images/dt/古城俯拍 其一.jpg", title: "古城俯拍 其一" },
-        { src: "assets/images/dt/古城俯拍 其三.jpg", title: "古城俯拍 其三" },
         { src: "assets/images/dt/古城俯拍 其二.jpg", title: "古城俯拍 其二" },
+        { src: "assets/images/dt/古城俯拍 其三.jpg", title: "古城俯拍 其三" },
         { src: "assets/images/dt/古城俯拍 其四.jpg", title: "古城俯拍 其四" },
         { src: "assets/images/dt/古城文庙 其一.jpg", title: "古城文庙 其一" },
         { src: "assets/images/dt/古城文庙 其二.jpg", title: "古城文庙 其二" },
@@ -882,8 +882,8 @@ const SITE_DATA = {
         { src: "assets/images/dt/大同古城纯阳宫 其二.jpg", title: "大同古城纯阳宫 其二" },
         { src: "assets/images/dt/大同古城魁星阁.jpg", title: "大同古城魁星阁" },
         { src: "assets/images/dt/恒山 其一.jpg", title: "恒山 其一" },
-        { src: "assets/images/dt/恒山 其三.jpg", title: "恒山 其三" },
         { src: "assets/images/dt/恒山 其二.jpg", title: "恒山 其二" },
+        { src: "assets/images/dt/恒山 其三.jpg", title: "恒山 其三" },
         { src: "assets/images/dt/恒山 其四.jpg", title: "恒山 其四" },
         { src: "assets/images/dt/悬空寺.jpg", title: "悬空寺" },
         { src: "assets/images/dt/永安禅寺.jpg", title: "永安禅寺" },
@@ -892,14 +892,16 @@ const SITE_DATA = {
         { src: "assets/images/dt/纯阳宫广场.jpg", title: "纯阳宫广场" },
         { src: "assets/images/dt/钟楼.jpg", title: "钟楼" },
         { src: "assets/images/dt/dtbu/九龙壁 航拍.jpg", title: "九龙壁 航拍" },
-        { src: "assets/images/dt/dtbu/云冈石窟 航拍 其二.jpg", title: "云冈石窟 航拍 其二" },
         { src: "assets/images/dt/dtbu/云冈石窟 航拍.jpg", title: "云冈石窟 航拍" },
+        { src: "assets/images/dt/dtbu/云冈石窟 航拍 其二.jpg", title: "云冈石窟 航拍 其二" },
         { src: "assets/images/dt/dtbu/华严寺 航拍.jpg", title: "华严寺 航拍" },
         { src: "assets/images/dt/dtbu/华严广场 航拍.jpg", title: "华严广场 航拍" },
         { src: "assets/images/dt/dtbu/善化寺 航拍.jpg", title: "善化寺 航拍" },
         { src: "assets/images/dt/dtbu/四牌坊中央枢纽.jpg", title: "四牌坊中央枢纽" },
         { src: "assets/images/dt/dtbu/恒山 俯瞰.jpg", title: "恒山 俯瞰" }
-      ]
+      ],
+    
+      cover: "assets/images/dt/云冈石窟昙曜五窟 其六.jpg"
     },
 
         {
@@ -944,6 +946,51 @@ const SITE_DATA = {
     },
         
     {
+  "city": "造像与壁画",
+  "seal": "像与绘",
+  "star": true,
+  "tags": ["大同", "华严寺", "古城", "关帝庙", "善化寺", "纯阳宫"],
+  "desc": "搜集造像与壁画",
+  "cover": "assets/images/dt/fxybh/造像与壁画-大同 华严寺 其七.jpg",
+  "photos": [
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 东方维纳斯.jpg", "title": "造像与壁画-大同 东方维纳斯"},
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 云冈石窟第6窟 其一.jpg", "title": "造像与壁画-大同 云冈石窟第6窟 其一"},
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 云冈石窟第6窟 其二.jpg", "title": "造像与壁画-大同 云冈石窟第6窟 其二"},
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 华严寺 其一.jpg", "title": "造像与壁画-大同 华严寺 其一"},
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 华严寺 其二.jpg", "title": "造像与壁画-大同 华严寺 其二"},
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 华严寺 其三.jpg", "title": "造像与壁画-大同 华严寺 其三"},
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 华严寺 其四.jpg", "title": "造像与壁画-大同 华严寺 其四"},
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 华严寺 其五.jpg", "title": "造像与壁画-大同 华严寺 其五"},
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 华严寺 其六.jpg", "title": "造像与壁画-大同 华严寺 其六"},
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 华严寺 其七.jpg", "title": "造像与壁画-大同 华严寺 其七"},
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 华严寺 其八.jpg", "title": "造像与壁画-大同 华严寺 其八"},
+      
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 善化寺 其一.jpg", "title": "造像与壁画-大同 善化寺 其一"},
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 善化寺 其二.jpg", "title": "造像与壁画-大同 善化寺 其二"},
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 善化寺 其三.jpg", "title": "造像与壁画-大同 善化寺 其三"},
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 善化寺 其四.jpg", "title": "造像与壁画-大同 善化寺 其四"},
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 善化寺 其五.jpg", "title": "造像与壁画-大同 善化寺 其五"},
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 善化寺 其六.jpg", "title": "造像与壁画-大同 善化寺 其六"},
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 善化寺 其七.jpg", "title": "造像与壁画-大同 善化寺 其七"},
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 善化寺 其八.jpg", "title": "造像与壁画-大同 善化寺 其八"},
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 善化寺吉祥天女.jpg", "title": "造像与壁画-大同 善化寺吉祥天女"},
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 善化寺天王 其一.jpg", "title": "造像与壁画-大同 善化寺天王 其一"},
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 善化寺天王 其二.jpg", "title": "造像与壁画-大同 善化寺天王 其二"},
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 善化寺天王 其三.jpg", "title": "造像与壁画-大同 善化寺天王 其三"},
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 善化寺天王 其四.jpg", "title": "造像与壁画-大同 善化寺天王 其四"},
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 善化寺天王 其五.jpg", "title": "造像与壁画-大同 善化寺天王 其五"},
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 大同古城关帝庙 其一.jpg", "title": "造像与壁画-大同 大同古城关帝庙 其一"},
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 大同古城关帝庙 其二.jpg", "title": "造像与壁画-大同 大同古城关帝庙 其二"},
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 大同古城关帝庙 其三.jpg", "title": "造像与壁画-大同 大同古城关帝庙 其三"},
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 大同古城关帝庙 其四.jpg", "title": "造像与壁画-大同 大同古城关帝庙 其四"},
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 大同古城关帝庙 其五.jpg", "title": "造像与壁画-大同 大同古城关帝庙 其五"},
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 大同古城关帝庙 其六.jpg", "title": "造像与壁画-大同 大同古城关帝庙 其六"},
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 大同古城纯阳宫 其一.jpg", "title": "造像与壁画-大同 大同古城纯阳宫 其一"},
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 大同古城纯阳宫 其二.jpg", "title": "造像与壁画-大同 大同古城纯阳宫 其二"},
+      {"src": "assets/images/dt/fxybh/造像与壁画-大同 大同古城纯阳宫 其三.jpg", "title": "造像与壁画-大同 大同古城纯阳宫 其三"}
+    ]
+},
+      {
       city: "北京 九坛八庙",
       desc: "九坛八庙是北京明清时期皇家祭祀建筑的总称，其中“九坛”包括天坛（含祈谷坛、圜丘坛）、地坛、日坛、月坛、社稷坛、先农坛（含太岁坛）、先蚕坛；“八庙”涵盖太庙、孔庙、历代帝王庙、奉先殿、传心殿、雍和宫、寿皇殿、堂子。堂子目前已无留存，故宫内传心殿、奉先殿不开放。",
       seal: "坛庙",
@@ -995,7 +1042,7 @@ const SITE_DATA = {
     
       cover: ""
     },
-      {
+     {
   "city": "中国 北京故宫",
   "seal": "京故宫",
   "star": true,
@@ -1130,7 +1177,149 @@ const SITE_DATA = {
       {"src": "assets/images/bj3/bjgg/雨中故宫万象.jpg", "title": "雨中故宫万象"}
     ]
 },
-     {
+        {
+  "city": "动物与花卉",
+  "seal": "动物与花",
+  "star": true,
+  "tags": ["北京", "大同"],
+  "desc": "拍摄到的花花和动物",
+  "cover": "assets/images/dongwuyuhuahui/北京 太庙石蒜.jpg",
+  "photos": [
+      {"src": "assets/images/dongwuyuhuahui/北京 北海 石蒜 其一.jpg", "title": "北京 北海 石蒜 其一"},
+      {"src": "assets/images/dongwuyuhuahui/北京 北海 石蒜 其二.jpg", "title": "北京 北海 石蒜 其二"},
+      {"src": "assets/images/dongwuyuhuahui/北京 北海 石蒜 其三.jpg", "title": "北京 北海 石蒜 其三"},
+      {"src": "assets/images/dongwuyuhuahui/北京 北海之荷.jpg", "title": "北京 北海之荷"},
+      {"src": "assets/images/dongwuyuhuahui/北京 北海夏荷 其一.jpg", "title": "北京 北海夏荷 其一"},
+      {"src": "assets/images/dongwuyuhuahui/北京 北海夏荷 其二.jpg", "title": "北京 北海夏荷 其二"},
+      {"src": "assets/images/dongwuyuhuahui/北京 北海秋英 其一.jpg", "title": "北京 北海秋英 其一"},
+      {"src": "assets/images/dongwuyuhuahui/北京 北海秋英 其二.jpg", "title": "北京 北海秋英 其二"},
+      {"src": "assets/images/dongwuyuhuahui/北京 北海秋英 其三.jpg", "title": "北京 北海秋英 其三"},
+      {"src": "assets/images/dongwuyuhuahui/北京 北海秋英 其四.jpg", "title": "北京 北海秋英 其四"},
+      {"src": "assets/images/dongwuyuhuahui/北京 北海秋英 其五.jpg", "title": "北京 北海秋英 其五"},
+      {"src": "assets/images/dongwuyuhuahui/北京 北海秋英 其六.jpg", "title": "北京 北海秋英 其六"},
+      {"src": "assets/images/dongwuyuhuahui/北京 北海秋英 其七.jpg", "title": "北京 北海秋英 其七"},
+      {"src": "assets/images/dongwuyuhuahui/北京 北海秋英 其八.jpg", "title": "北京 北海秋英 其八"},
+      {"src": "assets/images/dongwuyuhuahui/北京 北海秋英 其九.jpg", "title": "北京 北海秋英 其九"},
+      {"src": "assets/images/dongwuyuhuahui/北京 北海秋英 其十.jpg", "title": "北京 北海秋英 其十"},
+      {"src": "assets/images/dongwuyuhuahui/北京 北海秋英 十一.jpg", "title": "北京 北海秋英 十一"},
+      {"src": "assets/images/dongwuyuhuahui/北京 北海秋英 十二.jpg", "title": "北京 北海秋英 十二"},
+      {"src": "assets/images/dongwuyuhuahui/北京 北海鸦鸦.jpg", "title": "北京 北海鸦鸦"},
+      {"src": "assets/images/dongwuyuhuahui/北京 北海鸭鸭 其一.jpg", "title": "北京 北海鸭鸭 其一"},
+      {"src": "assets/images/dongwuyuhuahui/北京 北海鸭鸭 其二.jpg", "title": "北京 北海鸭鸭 其二"},
+      {"src": "assets/images/dongwuyuhuahui/北京 历代帝王庙 猫猫 其一.jpg", "title": "北京 历代帝王庙 猫猫 其一"},
+      {"src": "assets/images/dongwuyuhuahui/北京 历代帝王庙 猫猫 其二.jpg", "title": "北京 历代帝王庙 猫猫 其二"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园之荷 其一.jpg", "title": "北京 圆明园之荷 其一"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园之荷 其二.jpg", "title": "北京 圆明园之荷 其二"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园之荷 其三.jpg", "title": "北京 圆明园之荷 其三"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园之荷 其四.jpg", "title": "北京 圆明园之荷 其四"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园之莲 其一.jpg", "title": "北京 圆明园之莲 其一"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园之莲 其二.jpg", "title": "北京 圆明园之莲 其二"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园之莲 其三.jpg", "title": "北京 圆明园之莲 其三"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园之莲 其四.jpg", "title": "北京 圆明园之莲 其四"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园单叶.jpg", "title": "北京 圆明园单叶"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园博物馆.jpg", "title": "北京 圆明园博物馆"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园白骨顶鸡 其一.jpg", "title": "北京 圆明园白骨顶鸡 其一"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园白骨顶鸡 其二.jpg", "title": "北京 圆明园白骨顶鸡 其二"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园花丛 其一.jpg", "title": "北京 圆明园花丛 其一"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园花丛 其二.jpg", "title": "北京 圆明园花丛 其二"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园花丛 其三.jpg", "title": "北京 圆明园花丛 其三"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园花丛 其四.jpg", "title": "北京 圆明园花丛 其四"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园花丛 其五.jpg", "title": "北京 圆明园花丛 其五"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园花丛 其六.jpg", "title": "北京 圆明园花丛 其六"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园花丛 其七.jpg", "title": "北京 圆明园花丛 其七"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园花丛 其八.jpg", "title": "北京 圆明园花丛 其八"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园花丛 其九.jpg", "title": "北京 圆明园花丛 其九"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园花丛 其十.jpg", "title": "北京 圆明园花丛 其十"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园花丛 十一.jpg", "title": "北京 圆明园花丛 十一"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园花丛 十二.jpg", "title": "北京 圆明园花丛 十二"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园花丛 十三.jpg", "title": "北京 圆明园花丛 十三"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园花丛 十四.jpg", "title": "北京 圆明园花丛 十四"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园花丛 十五.jpg", "title": "北京 圆明园花丛 十五"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园花丛 十六.jpg", "title": "北京 圆明园花丛 十六"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园花丛 十七.jpg", "title": "北京 圆明园花丛 十七"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园花丛 十八.jpg", "title": "北京 圆明园花丛 十八"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园花丛 十九.jpg", "title": "北京 圆明园花丛 十九"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园花丛 二十.jpg", "title": "北京 圆明园花丛 二十"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园鸭子 其一.jpg", "title": "北京 圆明园鸭子 其一"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园鸭子 其二.jpg", "title": "北京 圆明园鸭子 其二"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园鸭子 其三.jpg", "title": "北京 圆明园鸭子 其三"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园鸭子与锦鲤 其一.jpg", "title": "北京 圆明园鸭子与锦鲤 其一"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园鸭子与锦鲤 其二.jpg", "title": "北京 圆明园鸭子与锦鲤 其二"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园鸳鸯 其一.jpg", "title": "北京 圆明园鸳鸯 其一"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园鸳鸯 其二.jpg", "title": "北京 圆明园鸳鸯 其二"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园鸳鸯 其三.jpg", "title": "北京 圆明园鸳鸯 其三"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园鸳鸯 其四.jpg", "title": "北京 圆明园鸳鸯 其四"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园鸳鸯 其五.jpg", "title": "北京 圆明园鸳鸯 其五"},
+      {"src": "assets/images/dongwuyuhuahui/北京 圆明园黑天鹅.jpg", "title": "北京 圆明园黑天鹅"},
+      {"src": "assets/images/dongwuyuhuahui/北京 天坛松鼠.jpg", "title": "北京 天坛松鼠"},
+      {"src": "assets/images/dongwuyuhuahui/北京 太庙桂花 其一.jpg", "title": "北京 太庙桂花 其一"},
+      {"src": "assets/images/dongwuyuhuahui/北京 太庙桂花 其二.jpg", "title": "北京 太庙桂花 其二"},
+      {"src": "assets/images/dongwuyuhuahui/北京 太庙桂花 其三.jpg", "title": "北京 太庙桂花 其三"},
+      {"src": "assets/images/dongwuyuhuahui/北京 太庙桂花 其四.jpg", "title": "北京 太庙桂花 其四"},
+      {"src": "assets/images/dongwuyuhuahui/北京 太庙石蒜.jpg", "title": "北京 太庙石蒜"},
+      {"src": "assets/images/dongwuyuhuahui/北京 太庙菊花 其一.jpg", "title": "北京 太庙菊花 其一"},
+      {"src": "assets/images/dongwuyuhuahui/北京 太庙菊花 其二.jpg", "title": "北京 太庙菊花 其二"},
+      {"src": "assets/images/dongwuyuhuahui/北京 太庙菊花 其三.jpg", "title": "北京 太庙菊花 其三"},
+      {"src": "assets/images/dongwuyuhuahui/北京 太庙菊花 其四.jpg", "title": "北京 太庙菊花 其四"},
+      {"src": "assets/images/dongwuyuhuahui/北京 太庙菊花 其五.jpg", "title": "北京 太庙菊花 其五"},
+      {"src": "assets/images/dongwuyuhuahui/北京 奥森之秋 其一.jpg", "title": "北京 奥森之秋 其一"},
+      {"src": "assets/images/dongwuyuhuahui/北京 奥森之秋 其二.jpg", "title": "北京 奥森之秋 其二"},
+      {"src": "assets/images/dongwuyuhuahui/北京 奥森之秋 其三.jpg", "title": "北京 奥森之秋 其三"},
+      {"src": "assets/images/dongwuyuhuahui/北京 奥森之秋 其四.jpg", "title": "北京 奥森之秋 其四"},
+      {"src": "assets/images/dongwuyuhuahui/北京 奥森之花 其一.jpg", "title": "北京 奥森之花 其一"},
+      {"src": "assets/images/dongwuyuhuahui/北京 奥森之花 其二.jpg", "title": "北京 奥森之花 其二"},
+      {"src": "assets/images/dongwuyuhuahui/北京 奥森之花 其三.jpg", "title": "北京 奥森之花 其三"},
+      {"src": "assets/images/dongwuyuhuahui/北京 奥森之花 其四.jpg", "title": "北京 奥森之花 其四"},
+      {"src": "assets/images/dongwuyuhuahui/北京 奥森之花 其五.jpg", "title": "北京 奥森之花 其五"},
+      {"src": "assets/images/dongwuyuhuahui/北京 奥森之花 其六.jpg", "title": "北京 奥森之花 其六"},
+      {"src": "assets/images/dongwuyuhuahui/北京 奥森之花 其七.jpg", "title": "北京 奥森之花 其七"},
+      {"src": "assets/images/dongwuyuhuahui/北京 奥森之花 其八.jpg", "title": "北京 奥森之花 其八"},
+      {"src": "assets/images/dongwuyuhuahui/北京 奥森之花 其九.jpg", "title": "北京 奥森之花 其九"},
+      {"src": "assets/images/dongwuyuhuahui/北京 奥森之花 其十.jpg", "title": "北京 奥森之花 其十"},
+      {"src": "assets/images/dongwuyuhuahui/北京 奥森之花 十一.jpg", "title": "北京 奥森之花 十一"},
+      {"src": "assets/images/dongwuyuhuahui/北京 奥森之花 十二.jpg", "title": "北京 奥森之花 十二"},
+      {"src": "assets/images/dongwuyuhuahui/北京 奥森之花 十三.jpg", "title": "北京 奥森之花 十三"},
+      {"src": "assets/images/dongwuyuhuahui/北京 奥森之花 十四.jpg", "title": "北京 奥森之花 十四"},
+      {"src": "assets/images/dongwuyuhuahui/北京 奥森之花 十五.jpg", "title": "北京 奥森之花 十五"},
+      {"src": "assets/images/dongwuyuhuahui/北京 奥森之花 十六.jpg", "title": "北京 奥森之花 十六"},
+      {"src": "assets/images/dongwuyuhuahui/北京 奥森之花 十七.jpg", "title": "北京 奥森之花 十七"},
+      {"src": "assets/images/dongwuyuhuahui/北京 奥森鸭群.jpg", "title": "北京 奥森鸭群"},
+      {"src": "assets/images/dongwuyuhuahui/北京 紫竹院之花.jpg", "title": "北京 紫竹院之花"},
+      {"src": "assets/images/dongwuyuhuahui/北京 藻园小玳瑁 其一.jpg", "title": "北京 藻园小玳瑁 其一"},
+      {"src": "assets/images/dongwuyuhuahui/北京 藻园小玳瑁 其二.jpg", "title": "北京 藻园小玳瑁 其二"},
+      {"src": "assets/images/dongwuyuhuahui/北京 藻园鸽子 其一.jpg", "title": "北京 藻园鸽子 其一"},
+      {"src": "assets/images/dongwuyuhuahui/北京 藻园鸽子 其二.jpg", "title": "北京 藻园鸽子 其二"},
+      {"src": "assets/images/dongwuyuhuahui/北京 颐和园夏之荷 其一.jpg", "title": "北京 颐和园夏之荷 其一"},
+      {"src": "assets/images/dongwuyuhuahui/北京 颐和园夏之荷 其二.jpg", "title": "北京 颐和园夏之荷 其二"},
+      {"src": "assets/images/dongwuyuhuahui/北京 颐和园夏之荷 其三.jpg", "title": "北京 颐和园夏之荷 其三"},
+      {"src": "assets/images/dongwuyuhuahui/北京 颐和园夏之荷 其四.jpg", "title": "北京 颐和园夏之荷 其四"},
+      {"src": "assets/images/dongwuyuhuahui/北京 颐和园夏之荷 其五.jpg", "title": "北京 颐和园夏之荷 其五"},
+      {"src": "assets/images/dongwuyuhuahui/北京 颐和园夏之荷 其六.jpg", "title": "北京 颐和园夏之荷 其六"},
+      {"src": "assets/images/dongwuyuhuahui/北京 鸿慈永秙 其一.jpg", "title": "北京 鸿慈永秙 其一"},
+      {"src": "assets/images/dongwuyuhuahui/北京 鸿慈永秙 其二.jpg", "title": "北京 鸿慈永秙 其二"},
+      {"src": "assets/images/dongwuyuhuahui/北京 鸿慈永秙 其三.jpg", "title": "北京 鸿慈永秙 其三"},
+      {"src": "assets/images/dongwuyuhuahui/北京 鸿慈永秙 其四.jpg", "title": "北京 鸿慈永秙 其四"},
+      {"src": "assets/images/dongwuyuhuahui/北京 鸿慈永秙 其五.jpg", "title": "北京 鸿慈永秙 其五"},
+      {"src": "assets/images/dongwuyuhuahui/北京 鸿慈永秙 锦鲤 其一.jpg", "title": "北京 鸿慈永秙 锦鲤 其一"},
+      {"src": "assets/images/dongwuyuhuahui/北京 鸿慈永秙 锦鲤 其二.jpg", "title": "北京 鸿慈永秙 锦鲤 其二"},
+      {"src": "assets/images/dongwuyuhuahui/北京 鸿慈永秙 锦鲤 其三.jpg", "title": "北京 鸿慈永秙 锦鲤 其三"},
+      {"src": "assets/images/dongwuyuhuahui/大同  云冈小猫 其一.jpg", "title": "大同  云冈小猫 其一"},
+      {"src": "assets/images/dongwuyuhuahui/大同  云冈小猫 其二.jpg", "title": "大同  云冈小猫 其二"},
+      {"src": "assets/images/dongwuyuhuahui/大同  云冈小猫 其三.jpg", "title": "大同  云冈小猫 其三"},
+      {"src": "assets/images/dongwuyuhuahui/大同  云冈小猫 其四.jpg", "title": "大同  云冈小猫 其四"},
+      {"src": "assets/images/dongwuyuhuahui/大同  法华寺 猫猫 其一.jpg", "title": "大同  法华寺 猫猫 其一"},
+      {"src": "assets/images/dongwuyuhuahui/大同  法华寺 猫猫 其二.jpg", "title": "大同  法华寺 猫猫 其二"},
+      {"src": "assets/images/dongwuyuhuahui/大同  法华寺 猫猫 其三.jpg", "title": "大同  法华寺 猫猫 其三"},
+      {"src": "assets/images/dongwuyuhuahui/大同  法华寺 猫猫 其四.jpg", "title": "大同  法华寺 猫猫 其四"},
+      {"src": "assets/images/dongwuyuhuahui/大同 云冈小猫 其一.jpg", "title": "大同 云冈小猫 其一"},
+      {"src": "assets/images/dongwuyuhuahui/大同 云冈小猫 其二.jpg", "title": "大同 云冈小猫 其二"},
+      {"src": "assets/images/dongwuyuhuahui/大同 云冈小猫 其三.jpg", "title": "大同 云冈小猫 其三"},
+      {"src": "assets/images/dongwuyuhuahui/大同 云冈小猫 其四.jpg", "title": "大同 云冈小猫 其四"},
+      {"src": "assets/images/dongwuyuhuahui/大同 大同古城纯阳宫 猫猫.jpg", "title": "大同 大同古城纯阳宫 猫猫"},
+      {"src": "assets/images/dongwuyuhuahui/大同 法华寺 猫猫.jpg", "title": "大同 法华寺 猫猫"}
+    ]
+},
+    {
       city: "中国 重庆",
       desc: "",
       seal: "渝",          // 本图集专属印章字（不想要就删掉这一行，会统一用 site.photoSeal）
@@ -1164,7 +1353,7 @@ const SITE_DATA = {
         { src: "assets/images/cq2/cq219.jpg", title: "大剧院与大江" }
       ]
     },
-        {
+    {
       city: "吉林 长春",
       desc: "",
       seal: "长",
@@ -1195,7 +1384,7 @@ const SITE_DATA = {
     
       cover: ""
     },
-    {
+     {
       city: "长春伪满和建国初期建筑",
       desc: "",
       seal: "伪满",
@@ -1236,7 +1425,7 @@ const SITE_DATA = {
         { src: "assets/images/weiman32.jpg", title: "鸣放宫摩天轮同框" }
       ]
     },
-    {
+       {
       city: "九龙壁",
       desc: "2026年11月7日，集齐三大九龙壁",
       star: true,
@@ -1249,7 +1438,7 @@ const SITE_DATA = {
         { src: "assets/images/jlb/故宫 九龙壁.jpg", title: "故宫 九龙壁" }
       ]
     },
-     {
+    {
       city: "山东 淄博",
       desc: "",
       seal: "淄", 
@@ -1280,7 +1469,7 @@ const SITE_DATA = {
         { src: "assets/images/zb2/唐库.jpg", title: "唐库文创园" }
       ]
     },
-       {
+        {
       city: "辽宁 沈阳",
       desc: "",
       seal: "沈",
@@ -1331,7 +1520,7 @@ const SITE_DATA = {
         { src: "assets/images/sy2/sy241.jpg", title: "北陵公园三" }
       ],
     
-      cover: ""
+      cover: "assets/images/sy2/sy222.jpg"
     },
     {
       city: "辽宁 大连",
@@ -1359,7 +1548,7 @@ const SITE_DATA = {
         { src: "assets/images/dl2/dl14.jpg", title: "黑石礁" }
       ]
     },
-        {
+    {
       city: "华东四市",
       seal: "沪苏杭",
       desc: "2019初至",
@@ -1377,6 +1566,7 @@ const SITE_DATA = {
         { src: "assets/images/hdws/苏州山塘街 其二.jpg", title: "苏州 山塘街 其二" }
       ]
     },
+  
     {
       city: "陕西 西安",
       desc: "2021年高考结束 至渭南、西安游玩。",
@@ -1447,7 +1637,6 @@ const SITE_DATA = {
     
       cover: "assets/images/taian/南天门俯拍.jpg"
     },
-  
     {
       city: "山东 青州",
       desc: "2025年冬至此游览。",
@@ -1614,7 +1803,7 @@ const SITE_DATA = {
     
       cover: "assets/images/lianyungang/连岛黄昏.jpg"
     },
-    {
+       {
       city: "四川 成都",
       desc: "2025年国庆至成都游玩。",
       seal: "蓉",
@@ -1645,7 +1834,8 @@ const SITE_DATA = {
     
       cover: "assets/images/chengdu/望江楼公园 其一.jpg"
     },
-    {
+  
+      {
       city: "黑龙江 哈尔滨",
       desc: "",
       seal: "哈",
@@ -1671,7 +1861,8 @@ const SITE_DATA = {
     
       cover: "assets/images/haerbin/索菲亚大教堂 其一.jpg"
     },
-       {
+    
+      {
       city: "名胜古迹 三山五岳",
       desc: "2021年至西岳华山，2025年至东岳泰山，2026年至北岳恒山。",
       seal: "五岳",
@@ -1684,7 +1875,7 @@ const SITE_DATA = {
 
       ]
     },
-  
+    
       {
       city: "江苏 徐州",
       desc: "",
