@@ -1181,7 +1181,7 @@ const SITE_DATA = {
   "city": "动物与花卉",
   "seal": "动物与花",
   "star": true,
-  "tags": ["北京", "大同"],
+  "tags": ["北京", "大同", "猫", "鸭", "莲", "荷"],
   "desc": "拍摄到的花花和动物",
   "cover": "assets/images/dongwuyuhuahui/北京 太庙石蒜.jpg",
   "photos": [
@@ -1217,7 +1217,7 @@ const SITE_DATA = {
       {"src": "assets/images/dongwuyuhuahui/北京 圆明园之莲 其三.jpg", "title": "北京 圆明园之莲 其三"},
       {"src": "assets/images/dongwuyuhuahui/北京 圆明园之莲 其四.jpg", "title": "北京 圆明园之莲 其四"},
       {"src": "assets/images/dongwuyuhuahui/北京 圆明园单叶.jpg", "title": "北京 圆明园单叶"},
-      {"src": "assets/images/dongwuyuhuahui/北京 圆明园博物馆.jpg", "title": "北京 圆明园博物馆"},
+      
       {"src": "assets/images/dongwuyuhuahui/北京 圆明园白骨顶鸡 其一.jpg", "title": "北京 圆明园白骨顶鸡 其一"},
       {"src": "assets/images/dongwuyuhuahui/北京 圆明园白骨顶鸡 其二.jpg", "title": "北京 圆明园白骨顶鸡 其二"},
       {"src": "assets/images/dongwuyuhuahui/北京 圆明园花丛 其一.jpg", "title": "北京 圆明园花丛 其一"},
