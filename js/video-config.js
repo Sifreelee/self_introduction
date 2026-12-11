@@ -39,6 +39,14 @@ window.VIDEO_CONFIG = {
       "src": "assets/videos/video-7b063d48e14b.mp4",
       "poster": "assets/videos/video-7b063d48e14b.jpg",
       "duration": 82.15
+    },
+    {
+      "title": "北京记忆",
+      "description": "北京快闪第二弹",
+      "location": "北京故宫 九坛八庙",
+      "src": "assets/videos/video-cd5128cf7ed1.mp4",
+      "poster": "assets/videos/video-cd5128cf7ed1.jpg",
+      "duration": 18.95
     }
   ]
 };
